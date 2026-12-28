@@ -1,0 +1,8 @@
+/* Review selectors, properties, values, and comments. */
+:root { --accent: #b84c61; }
+.card {
+  color: var(--accent);
+  padding: 1.5rem;
+  border: 2px solid currentColor;
+}
+.card:hover { opacity: 0.9; }

@@ -37,6 +37,7 @@ jobs:
             exit 1
           fi
       - run: npm ci
+      - run: npm run validate
       - name: Package stable VSIX
         run: npm run build
       - uses: actions/upload-artifact@v4

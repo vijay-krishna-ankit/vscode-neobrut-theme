@@ -8,6 +8,12 @@
 
 To build an installable VSIX, run `npm install` once, then run `npm run build`. Use **Extensions: Install from VSIX** in VS Code and select the generated file in `dist/`. To rebuild the icon font after editing `scripts/build-product-icons.py`, install Python `fonttools` and run `python scripts/build-product-icons.py`.
 
+Run `npm run validate` after editing a theme. It checks contributed theme files, color syntax, a curated list of VS Code 1.151.1 color IDs, transparency for diff and merge overlays, required UI colors, semantic highlighting, and contrast for editor text, comments, and active tab labels. The ID list in `scripts/vscode-color-ids.json` covers colors used by this project, not every VS Code color: verify new IDs against the [theme color reference](https://code.visualstudio.com/api/references/theme-color) before adding them. It does not replace visual review or check every color combination.
+
+### Visual review
+
+Open the files in `samples/` in the Extension Development Host. For each light and dark palette, check comments, strings, functions, types, properties, numbers, and errors. Repeat with semantic highlighting enabled and disabled (`editor.semanticHighlighting.enabled`), using the appropriate language extensions. Check selections, hover and focus states, terminal ANSI colors, diagnostics, source control decorations, diffs, merge conflicts, the secondary sidebar, chat, inline chat, agent sessions, and debugging. Check the classic and experimental modern UI, including inactive windows. Compare foregrounds against their actual backgrounds and review at normal zoom. Capture updated screenshots when a visual change is ready for release.
+
 ## GitHub builds and releases
 
 GitHub Actions builds a VSIX on pushes to `main`, pull requests, and manual runs. Download it from the run's **Artifacts** section. Actions must be enabled in the repository settings.
