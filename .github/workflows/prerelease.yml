@@ -26,6 +26,7 @@ jobs:
             exit 1
           fi
       - run: npm ci
+      - run: npm run validate
       - name: Package prerelease VSIX
         run: npm run build -- --pre-release
       - name: Create GitHub prerelease

@@ -2,5 +2,7 @@
 .github/**
 CONTRIBUTING.md
 scripts/**
+samples/**
+*.log
 *.vsix
 dist/**

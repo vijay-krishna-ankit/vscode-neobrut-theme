@@ -1,0 +1,6 @@
+{
+  "name": "NeuBrut",
+  "enabled": true,
+  "colors": ["#B84C61", "#006D77"],
+  "settings": { "contrast": 4.5, "notes": null }
+}

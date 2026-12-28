@@ -110,6 +110,8 @@ These settings are experimental and may change. The theme cannot enable the tab 
 
 For development and release instructions, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
+For changes between versions, see [CHANGELOG.md](CHANGELOG.md).
+
 ## License
 
 Copyright © 2026 Vijay Krishna Ankit. NeuBrut is licensed under the [GNU General Public License, version 3](LICENSE).
